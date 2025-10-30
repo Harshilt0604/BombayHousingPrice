@@ -220,7 +220,7 @@ pipe = Pipeline([
 ])
 
 pipe.fit(X_train, y_train)
-print("✅ Model trained successfully.")
+print(" Model trained successfully.")
 
 # -------- 7) Predict & evaluate (version-proof RMSE) --------
 y_pred = pipe.predict(X_test)
